@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "orogeny:alpine_meadow",
+    "orogeny:alpine_tundra",
+    "orogeny:canyon",
+    "orogeny:highland_steppe",
+    "orogeny:scree_slopes",
+    "orogeny:serrated_peaks",
+    "orogeny:summit_glacier",
+    "orogeny:volcanic_isle"
+  ]
+}

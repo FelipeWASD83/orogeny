@@ -1,0 +1,26 @@
+{
+  "type": "orogeny:shared",
+  "argument": {
+    "type": "minecraft:add",
+    "argument1": 0.390625,
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": 0.08333333333333333,
+      "argument2": {
+        "type": "minecraft:add",
+        "argument1": "orogeny:h512/height",
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": -1.0,
+          "argument2": {
+            "type": "minecraft:y_clamped_gradient",
+            "from_y": -4000,
+            "to_y": 4000,
+            "from_value": -4000.0,
+            "to_value": 4000.0
+          }
+        }
+      }
+    }
+  }
+}

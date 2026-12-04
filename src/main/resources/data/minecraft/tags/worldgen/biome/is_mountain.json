@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "orogeny:alpine_meadow",
+    "orogeny:alpine_tundra",
+    "orogeny:cloud_forest",
+    "orogeny:fjord_coast",
+    "orogeny:glacial_valley",
+    "orogeny:montane_forest",
+    "orogeny:scree_slopes",
+    "orogeny:serrated_peaks",
+    "orogeny:subalpine_forest",
+    "orogeny:summit_glacier"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "feature": "minecraft:acacia_checked",
+        "chance": 0.4
+      },
+      {
+        "feature": "minecraft:jungle_bush",
+        "chance": 0.3
+      }
+    ],
+    "default": "minecraft:oak_checked"
+  }
+}

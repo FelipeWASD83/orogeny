@@ -1,0 +1,26 @@
+{
+  "type": "orogeny:shared",
+  "argument": {
+    "type": "minecraft:flat_cache",
+    "argument": {
+      "type": "orogeny:column_cache",
+      "argument": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": 0.45,
+          "argument2": "orogeny:massif/b1"
+        },
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": 0.55,
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": "orogeny:massif/b1",
+            "argument2": "orogeny:massif/b2"
+          }
+        }
+      }
+    }
+  }
+}

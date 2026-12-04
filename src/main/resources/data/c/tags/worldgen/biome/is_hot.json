@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "orogeny:canyon",
+    "orogeny:cloud_forest",
+    "orogeny:highland_shrubland",
+    "orogeny:scree_slopes",
+    "orogeny:volcanic_isle"
+  ]
+}

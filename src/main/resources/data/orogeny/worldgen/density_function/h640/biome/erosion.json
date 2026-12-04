@@ -1,0 +1,48 @@
+{
+  "type": "orogeny:shared",
+  "argument": {
+    "type": "minecraft:flat_cache",
+    "argument": {
+      "type": "orogeny:column_cache",
+      "argument": {
+        "type": "minecraft:add",
+        "argument1": {
+          "type": "minecraft:add",
+          "argument1": -0.2,
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": 1.2,
+            "argument2": "orogeny:h640/biome/elevation"
+          }
+        },
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": -0.25,
+          "argument2": {
+            "type": "minecraft:spline",
+            "spline": {
+              "coordinate": {
+                "type": "minecraft:noise",
+                "noise": "orogeny:deep_dark_region",
+                "xz_scale": 0.6,
+                "y_scale": 0.0
+              },
+              "points": [
+                {
+                  "location": 0.15,
+                  "value": 0.0,
+                  "derivative": 0.0
+                },
+                {
+                  "location": 0.35,
+                  "value": 1.0,
+                  "derivative": 0.0
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

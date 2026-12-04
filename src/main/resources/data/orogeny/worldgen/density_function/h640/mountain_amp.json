@@ -1,0 +1,25 @@
+{
+  "type": "orogeny:shared",
+  "argument": {
+    "type": "minecraft:flat_cache",
+    "argument": {
+      "type": "orogeny:column_cache",
+      "argument": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": 380.0,
+          "argument2": {
+            "type": "orogeny:config_value",
+            "key": "mountain_scale"
+          }
+        },
+        "argument2": {
+          "type": "minecraft:mul",
+          "argument1": "orogeny:range/belt",
+          "argument2": "orogeny:range/uplift"
+        }
+      }
+    }
+  }
+}

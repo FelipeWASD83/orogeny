@@ -1,0 +1,34 @@
+{
+  "type": "orogeny:shared",
+  "argument": {
+    "type": "minecraft:flat_cache",
+    "argument": {
+      "type": "orogeny:column_cache",
+      "argument": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": "orogeny:h640/mountain_amp",
+          "argument2": {
+            "type": "minecraft:add",
+            "argument1": 0.45,
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": 0.6,
+              "argument2": "orogeny:massif/detail"
+            }
+          }
+        },
+        "argument2": {
+          "type": "minecraft:add",
+          "argument1": 0.3,
+          "argument2": {
+            "type": "minecraft:mul",
+            "argument1": 0.7,
+            "argument2": "orogeny:land_factor"
+          }
+        }
+      }
+    }
+  }
+}

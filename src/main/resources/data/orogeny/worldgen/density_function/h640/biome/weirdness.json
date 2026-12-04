@@ -1,0 +1,164 @@
+{
+  "type": "orogeny:shared",
+  "argument": {
+    "type": "minecraft:flat_cache",
+    "argument": {
+      "type": "orogeny:column_cache",
+      "argument": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:range_choice",
+          "input": "orogeny:climate/dry_warm",
+          "min_inclusive": 0.3,
+          "max_exclusive": 10.0,
+          "when_in_range": {
+            "type": "minecraft:range_choice",
+            "input": "orogeny:climate/plateau_region",
+            "min_inclusive": 0.5,
+            "max_exclusive": 10.0,
+            "when_in_range": 1.0,
+            "when_out_of_range": -1.0
+          },
+          "when_out_of_range": {
+            "type": "minecraft:range_choice",
+            "input": {
+              "type": "minecraft:noise",
+              "noise": "orogeny:variant",
+              "xz_scale": 0.6,
+              "y_scale": 0.0
+            },
+            "min_inclusive": 0.0,
+            "max_exclusive": 10.0,
+            "when_in_range": 1.0,
+            "when_out_of_range": -1.0
+          }
+        },
+        "argument2": {
+          "type": "minecraft:min",
+          "argument1": {
+            "type": "minecraft:clamp",
+            "input": {
+              "type": "minecraft:mul",
+              "argument1": "orogeny:river/distance",
+              "argument2": {
+                "type": "minecraft:spline",
+                "spline": {
+                  "coordinate": {
+                    "type": "minecraft:add",
+                    "argument1": 0.035,
+                    "argument2": {
+                      "type": "minecraft:mul",
+                      "argument1": 0.24,
+                      "argument2": {
+                        "type": "minecraft:clamp",
+                        "input": {
+                          "type": "minecraft:mul",
+                          "argument1": 0.0033333333333333335,
+                          "argument2": {
+                            "type": "minecraft:add",
+                            "argument1": "orogeny:h640/height_envelope_raw",
+                            "argument2": {
+                              "type": "minecraft:mul",
+                              "argument1": -1.0,
+                              "argument2": 63
+                            }
+                          }
+                        },
+                        "min": 0.0,
+                        "max": 1.2
+                      }
+                    }
+                  },
+                  "points": [
+                    {
+                      "location": 0.03,
+                      "value": 33.333333333333336,
+                      "derivative": -1111.111111111111
+                    },
+                    {
+                      "location": 0.0391589964238476,
+                      "value": 25.53691594075189,
+                      "derivative": -652.1340757650281
+                    },
+                    {
+                      "location": 0.05111423336409695,
+                      "value": 19.564022272950847,
+                      "derivative": -382.7509674965168
+                    },
+                    {
+                      "location": 0.06671940271707946,
+                      "value": 14.988143767420306,
+                      "derivative": -224.64445359286017
+                    },
+                    {
+                      "location": 0.08708882841331207,
+                      "value": 11.482529024895502,
+                      "derivative": -131.84847280756767
+                    },
+                    {
+                      "location": 0.11367703734646549,
+                      "value": 8.796851354880006,
+                      "derivative": -77.3845937598542
+                    },
+                    {
+                      "location": 0.14838262329746102,
+                      "value": 6.739333607785805,
+                      "derivative": -45.41861747703123
+                    },
+                    {
+                      "location": 0.1936838205022134,
+                      "value": 5.1630538751613075,
+                      "derivative": -26.6571253178182
+                    },
+                    {
+                      "location": 0.2528154678134438,
+                      "value": 3.955454184227029,
+                      "derivative": -15.645617803519114
+                    },
+                    {
+                      "location": 0.33,
+                      "value": 3.0303030303030303,
+                      "derivative": -9.182736455463727
+                    }
+                  ]
+                }
+              }
+            },
+            "min": 0.0,
+            "max": 1.0
+          },
+          "argument2": {
+            "type": "minecraft:add",
+            "argument1": 0.08,
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": 0.92,
+              "argument2": {
+                "type": "minecraft:clamp",
+                "input": {
+                  "type": "minecraft:mul",
+                  "argument1": {
+                    "type": "minecraft:add",
+                    "argument1": 1.0,
+                    "argument2": "orogeny:h640/gully_profile"
+                  },
+                  "argument2": {
+                    "type": "minecraft:add",
+                    "argument1": 0.35,
+                    "argument2": {
+                      "type": "minecraft:mul",
+                      "argument1": 0.65,
+                      "argument2": "orogeny:massif/detail"
+                    }
+                  }
+                },
+                "min": 0.0,
+                "max": 1.0
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

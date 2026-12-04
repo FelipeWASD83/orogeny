@@ -1,0 +1,30 @@
+{
+  "type": "orogeny:shared",
+  "argument": {
+    "type": "minecraft:flat_cache",
+    "argument": {
+      "type": "orogeny:column_cache",
+      "argument": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:mul",
+              "argument1": 75.0,
+              "argument2": "orogeny:range/foothills"
+            },
+            "argument2": {
+              "type": "minecraft:mul",
+              "argument1": 34.0,
+              "argument2": "orogeny:hills/hilliness"
+            }
+          },
+          "argument2": "orogeny:hills/shape"
+        },
+        "argument2": "orogeny:land_factor"
+      }
+    }
+  }
+}

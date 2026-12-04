@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "orogeny:cloud_forest",
+    "orogeny:foothills",
+    "orogeny:montane_forest",
+    "orogeny:subalpine_forest"
+  ]
+}

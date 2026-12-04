@@ -1,0 +1,28 @@
+{
+  "type": "orogeny:shared",
+  "argument": {
+    "type": "minecraft:flat_cache",
+    "argument": {
+      "type": "orogeny:column_cache",
+      "argument": {
+        "type": "minecraft:abs",
+        "argument": {
+          "type": "orogeny:config_noise",
+          "noise": "orogeny:range",
+          "xz_scale": 0.17,
+          "scale_key": "range_frequency",
+          "shift_x": {
+            "type": "minecraft:mul",
+            "argument1": 70.0,
+            "argument2": "orogeny:warp/range_x"
+          },
+          "shift_z": {
+            "type": "minecraft:mul",
+            "argument1": 70.0,
+            "argument2": "orogeny:warp/range_z"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "orogeny:shared",
+  "argument": {
+    "type": "minecraft:flat_cache",
+    "argument": {
+      "type": "orogeny:column_cache",
+      "argument": {
+        "type": "minecraft:shifted_noise",
+        "noise": "orogeny:humidity",
+        "xz_scale": 0.2,
+        "y_scale": 0.0,
+        "shift_x": {
+          "type": "minecraft:mul",
+          "argument1": 30.0,
+          "argument2": "orogeny:warp/continent_z"
+        },
+        "shift_y": 0.0,
+        "shift_z": {
+          "type": "minecraft:mul",
+          "argument1": 30.0,
+          "argument2": "orogeny:warp/continent_x"
+        }
+      }
+    }
+  }
+}

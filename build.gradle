@@ -1,0 +1,119 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+    id 'idea'
+}
+
+version = mod_version
+group = mod_group_id
+
+base {
+    archivesName = "${mod_id}-neoforge-1.21.1"
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+// The evaluation harness (generates a world on a headless server, measures it and dumps it for the images) lives in
+// its own source set so it never goes into the jar.
+sourceSets {
+    eval
+}
+
+neoForge {
+    version = project.neo_version
+
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.parchment_minecraft_version
+    }
+
+    accessTransformers = files('src/main/resources/META-INF/accesstransformer.cfg')
+
+    addModdingDependenciesTo sourceSets.eval
+
+    runs {
+        // Opens a Minecraft window. The evaluation tools never use it.
+        client {
+            client()
+        }
+        // Headless servers for tools\eval.py. Each one creates a fresh world, samples and generates a fixed area,
+        // writes the data to its folder and stops. The world type is decided by the folder (config and extra mods),
+        // which tools\eval.py prepares before starting the run.
+        evalOrogeny {
+            server()
+            gameDirectory = project.file('runs/eval/orogeny')
+            sourceSet = sourceSets.eval
+            programArguments.add('--nogui')
+            systemProperty 'orogeny.eval', 'true'
+        }
+        evalVanilla {
+            server()
+            gameDirectory = project.file('runs/eval/vanilla')
+            sourceSet = sourceSets.eval
+            programArguments.add('--nogui')
+            systemProperty 'orogeny.eval', 'true'
+        }
+        evalDuo {
+            server()
+            gameDirectory = project.file('runs/eval/duo')
+            sourceSet = sourceSets.eval
+            programArguments.add('--nogui')
+            systemProperty 'orogeny.eval', 'true'
+        }
+        configureEach {
+            logLevel = org.slf4j.event.Level.INFO
+            jvmArguments.addAll('-Xmx10G', '-XX:+UseZGC', '-XX:+ZGenerational')
+            // python tools\eval.py run <name> --profile: a JFR CPU profile of the whole run, in the run folder
+            if (project.hasProperty('noAquiferShortcut')) {
+                systemProperty 'orogeny.aquiferShortcut', 'false'
+            }
+            if (project.hasProperty('jfr')) {
+                jvmArguments.add('-XX:StartFlightRecording=filename=eval.jfr,settings=profile,dumponexit=true')
+            }
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+            sourceSet(sourceSets.eval)
+        }
+    }
+}
+
+dependencies {
+    evalImplementation sourceSets.main.output
+
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+test {
+    useJUnitPlatform()
+}
+
+var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            neo_version_min        : neo_version_min,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : mod_version,
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from "src/main/templates"
+    into "build/generated/sources/modMetadata"
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.compilerArgs << '-Xlint:deprecation'
+}

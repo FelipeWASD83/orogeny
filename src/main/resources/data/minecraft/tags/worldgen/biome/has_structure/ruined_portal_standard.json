@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "orogeny:fjord_coast",
+    "orogeny:foothills",
+    "orogeny:glacial_valley",
+    "orogeny:highland_moor",
+    "orogeny:highland_shrubland",
+    "orogeny:highland_valley",
+    "orogeny:montane_forest",
+    "orogeny:subalpine_forest"
+  ]
+}

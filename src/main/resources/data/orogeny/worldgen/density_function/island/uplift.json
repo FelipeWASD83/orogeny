@@ -1,0 +1,67 @@
+{
+  "type": "orogeny:shared",
+  "argument": {
+    "type": "minecraft:flat_cache",
+    "argument": {
+      "type": "orogeny:column_cache",
+      "argument": {
+        "type": "minecraft:mul",
+        "argument1": {
+          "type": "minecraft:mul",
+          "argument1": {
+            "type": "minecraft:spline",
+            "spline": {
+              "coordinate": {
+                "type": "minecraft:noise",
+                "noise": "orogeny:island_region",
+                "xz_scale": 0.45,
+                "y_scale": 0.0
+              },
+              "points": [
+                {
+                  "location": 0.2,
+                  "value": 0.0,
+                  "derivative": 0.0
+                },
+                {
+                  "location": 0.5,
+                  "value": 1.0,
+                  "derivative": 0.0
+                }
+              ]
+            }
+          },
+          "argument2": "orogeny:sea_factor"
+        },
+        "argument2": {
+          "type": "minecraft:spline",
+          "spline": {
+            "coordinate": {
+              "type": "minecraft:noise",
+              "noise": "orogeny:island",
+              "xz_scale": 0.4,
+              "y_scale": 0.0
+            },
+            "points": [
+              {
+                "location": 0.28,
+                "value": 0.0,
+                "derivative": 0.0
+              },
+              {
+                "location": 0.5,
+                "value": 0.6,
+                "derivative": 2.0
+              },
+              {
+                "location": 0.8,
+                "value": 1.0,
+                "derivative": 0.0
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

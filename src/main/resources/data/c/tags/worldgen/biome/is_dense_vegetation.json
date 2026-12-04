@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "orogeny:cloud_forest",
+    "orogeny:fjord_coast",
+    "orogeny:montane_forest"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "orogeny:foothills",
+    "orogeny:highland_moor",
+    "orogeny:highland_shrubland",
+    "orogeny:highland_steppe",
+    "orogeny:highland_valley"
+  ]
+}

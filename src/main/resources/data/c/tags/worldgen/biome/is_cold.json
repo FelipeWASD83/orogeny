@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "orogeny:alpine_tundra",
+    "orogeny:fjord_coast",
+    "orogeny:glacial_valley",
+    "orogeny:highland_steppe",
+    "orogeny:serrated_peaks",
+    "orogeny:subalpine_forest",
+    "orogeny:summit_glacier",
+    "orogeny:volcanic_isle"
+  ]
+}

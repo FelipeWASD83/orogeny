@@ -1,0 +1,10 @@
+{
+  "type": "orogeny:shared",
+  "argument": {
+    "type": "minecraft:flat_cache",
+    "argument": {
+      "type": "orogeny:column_cache",
+      "argument": "orogeny:climate/humidity_raw"
+    }
+  }
+}

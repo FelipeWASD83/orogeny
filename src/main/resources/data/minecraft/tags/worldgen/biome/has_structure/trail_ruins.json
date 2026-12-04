@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "orogeny:fjord_coast",
+    "orogeny:glacial_valley",
+    "orogeny:subalpine_forest"
+  ]
+}

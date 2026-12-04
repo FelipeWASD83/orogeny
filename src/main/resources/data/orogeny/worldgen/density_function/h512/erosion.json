@@ -1,0 +1,21 @@
+{
+  "type": "orogeny:shared",
+  "argument": {
+    "type": "minecraft:flat_cache",
+    "argument": {
+      "type": "orogeny:column_cache",
+      "argument": {
+        "type": "orogeny:erosion",
+        "input": "orogeny:h512/height_envelope",
+        "cell": 220.0,
+        "octaves": 5,
+        "gain": 0.5,
+        "lacunarity": 2.0,
+        "slope_strength": 1.5,
+        "slope_cap": 1.0,
+        "branch_strength": 0.6,
+        "gradient_step": 4
+      }
+    }
+  }
+}

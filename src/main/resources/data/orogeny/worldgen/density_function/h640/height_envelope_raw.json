@@ -1,0 +1,54 @@
+{
+  "type": "orogeny:shared",
+  "argument": {
+    "type": "minecraft:flat_cache",
+    "argument": {
+      "type": "orogeny:column_cache",
+      "argument": {
+        "type": "minecraft:spline",
+        "spline": {
+          "coordinate": {
+            "type": "minecraft:add",
+            "argument1": {
+              "type": "minecraft:add",
+              "argument1": {
+                "type": "minecraft:add",
+                "argument1": "orogeny:h640/base",
+                "argument2": "orogeny:h640/mountains"
+              },
+              "argument2": "orogeny:h640/hills"
+            },
+            "argument2": "orogeny:h640/island_lift"
+          },
+          "points": [
+            {
+              "location": -200.0,
+              "value": -200.0,
+              "derivative": 1.0
+            },
+            {
+              "location": 435.0,
+              "value": 435.0,
+              "derivative": 1.0
+            },
+            {
+              "location": 515.0,
+              "value": 485.0,
+              "derivative": 0.4
+            },
+            {
+              "location": 595.0,
+              "value": 505.0,
+              "derivative": 0.15
+            },
+            {
+              "location": 975.0,
+              "value": 525.0,
+              "derivative": 0.0
+            }
+          ]
+        }
+      }
+    }
+  }
+}

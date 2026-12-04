@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "orogeny:scree_slopes",
+    "orogeny:serrated_peaks",
+    "orogeny:summit_glacier"
+  ]
+}

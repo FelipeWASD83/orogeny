@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "orogeny:alpine_meadow",
+    "orogeny:alpine_tundra",
+    "orogeny:canyon",
+    "orogeny:cloud_forest",
+    "orogeny:fjord_coast",
+    "orogeny:foothills",
+    "orogeny:glacial_valley",
+    "orogeny:highland_moor",
+    "orogeny:highland_shrubland",
+    "orogeny:highland_steppe",
+    "orogeny:highland_valley",
+    "orogeny:montane_forest",
+    "orogeny:scree_slopes",
+    "orogeny:serrated_peaks",
+    "orogeny:subalpine_forest",
+    "orogeny:summit_glacier"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "orogeny:alpine_meadow",
+    "orogeny:highland_moor",
+    "orogeny:highland_shrubland",
+    "orogeny:highland_steppe"
+  ]
+}

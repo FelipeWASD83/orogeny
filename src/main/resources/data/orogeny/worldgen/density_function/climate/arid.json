@@ -1,0 +1,14 @@
+{
+  "type": "orogeny:shared",
+  "argument": {
+    "type": "minecraft:flat_cache",
+    "argument": {
+      "type": "orogeny:column_cache",
+      "argument": {
+        "type": "minecraft:mul",
+        "argument1": "orogeny:climate/dry_warm",
+        "argument2": "orogeny:climate/plateau_region"
+      }
+    }
+  }
+}
